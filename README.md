@@ -2,7 +2,7 @@
 
 A full-stack web application that reconstructs semantic document structure from raw PDF text positions and formatting using **geometry + heuristics** (no paid APIs).
 
-## 📦 Project Structure
+##  Project Structure
 
 ```
 pdf-reconstructor/
@@ -27,7 +27,7 @@ pdf-reconstructor/
 └── README.md
 ```
 
-## 🚀 Quick Start (Local)
+##  Quick Start (Local)
 
 ### Prerequisites
 - Python 3.11+
@@ -67,14 +67,14 @@ Frontend runs at: http://localhost:5173
 docker-compose up --build
 ```
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 cd backend
 python -m pytest tests/ -v
 ```
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 | Method | Path | Description |
 |--------|------|-------------|
@@ -115,7 +115,7 @@ python -m pytest tests/ -v
 }
 ```
 
-## 🧠 Pipeline
+##  Pipeline
 
 ```
 PDF Upload
@@ -132,7 +132,7 @@ PDF Upload
   → Export (JSON / HTML / Markdown)
 ```
 
-## 🎨 UI Features
+##  UI Features
 
 - **Drag-and-drop** PDF upload
 - **PDF.js** viewer with zoom/pan controls
@@ -142,7 +142,7 @@ PDF Upload
 - **Confidence scores** shown for every element
 - **Export panel** with syntax-highlighted JSON/HTML/Markdown preview + download
 
-## 📋 Detected Element Types
+##  Detected Element Types
 
 | Type | Detection Method |
 |------|-----------------|
@@ -152,7 +152,7 @@ PDF Upload
 | `list` | Bullet chars (•‣▸●…), ordered patterns (1. a. i.) |
 | `table` | X-alignment clustering + ruled vector lines |
 
-## ⚙️ Handling Edge Cases
+##  Handling Edge Cases
 
 - **Image-only PDFs**: detected (no text extracted), warning returned
 - **Encrypted PDFs**: raises `ExtractionError` with clear message
@@ -160,7 +160,7 @@ PDF Upload
 - **Multi-column**: histogram gap analysis detects columns, reading order preserved
 - **Corrupted PDFs**: PyMuPDF error caught and re-raised as HTTP 422
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technologies |
 |-------|-------------|
