@@ -1,2 +1,3 @@
-# pdf-reconstructor
 PDF Reconstructor is a developer-focused document intelligence web tool. Traditional PDF parsers output unstructured blocks of raw text, losing reading order, tables, and heading hierarchies.
+
+My application uses spatial geometry heuristics in Python (PyMuPDF) to reconstruct the semantic hierarchy and multi-column reading flow of any PDF, rendering it inside a modern React canvas interface. Users can inspect bounding boxes, draw manual corrections, export clean Markdown/HTML and multi-sheet Excel tables, and query the document using an integrated Groq AI RAG Assistant that cites the exact page and coordinates of every answer.
